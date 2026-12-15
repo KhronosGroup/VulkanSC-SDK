@@ -48,6 +48,10 @@ jobs:
     - name: install python packages
       run: python3 -m pip install pyparsing
 
+    - name: git configure long path
+      if: ${{ contains(matrix.WORKFLOW, 'windows') }}
+      run: git config --global core.longpaths true
+
     - name: Get windowing system packages
       if: ${{ contains(matrix.WORKFLOW, 'linux') }}
       run: |
