@@ -73,7 +73,11 @@
         },
         {
             "name": "cache-args-ci",
-            "hidden": true
+            "hidden": true,
+            "cacheVariables": {
+                "ValidationLayers_TAG": "193cef939d937717db448e9e3c5b8933540da8c5",
+                "Emulation_TAG": "72c858ecf82e70c4e52c125345627e514196113a"
+            }
         },
         {
             "name": "ninja-linux-ci",
